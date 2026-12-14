@@ -14,3 +14,12 @@ body{
     color:blue;
     line-height:1.6;
 }
+
+section{
+    padding:65px 8%;
+}
+
+section h2{
+    text-align:center;
+    
+}
