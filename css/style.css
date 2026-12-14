@@ -275,3 +275,56 @@ nav{
     color:skyblue;
     font-weight:bold;
 }
+
+.Contact{
+    background-color:white;
+    text-align:center;
+}
+
+.Contact form{
+    max-width:500px;
+    margin:30px auto 0;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.Contact input,.Contact textarea{
+    width:100%;
+    padding:14px;
+    border:1px solid #cbd5e1;
+    border-radius:6px;
+    font-size:15px;
+    outline:none;
+}
+
+.Contact input:focus,.Contact textarea:focus{
+    border-color: #0284c7;
+}
+
+.Contact textarea{
+    height:130px;
+    resize:vertical;
+}
+
+.Contact button{
+    align-self:center;
+}
+
+footer {
+    background-color: #102a43;
+    color:white;
+    text-align:center;
+    padding:30px 15px;
+}
+
+footer h3 {
+    font-size:25px;
+    color: #38bdf8;
+    margin-bottom:8px;
+}
+
+footer p{
+    margin:8px 0;
+    font-size:14px;
+}
