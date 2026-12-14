@@ -22,7 +22,7 @@ section{
 section h2{
     text-align:center;
     font-size:32px;
-    color:dark-blue;
+    color:yellow;
     margin-bottom:15px;
 }
 
@@ -30,4 +30,74 @@ section > p{
     text-align:center;
     margin-bottom:30px;
     color:light-blue;
+}
+
+header{
+    background-color:midnightblue;
+    color:white;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+header h1{
+    font-size:25px;
+    color:skyblue;
+}
+
+header h2{
+    font-size:15px;
+    color:white;
+    margin-left:auto;
+    margin-right:25px;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:15px;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:skyblue;
+}
+
+.menu-toggle{
+    display:none;
+    background:none;
+    border:none;
+    color:white;
+    font-size:25px;
+    cursor:pointer;
+}
+
+.Hero{
+    min-height: 520px;
+    background-image:
+        linear-gradient(
+            rgba(10,30,50,0.65),
+            rgba(10,30,50,0.65)
+        ),
+        url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
 }
